@@ -1,0 +1,252 @@
+{
+  "best_tree_params": {
+    "max_depth_param": 9,
+    "actual_depth": 9,
+    "n_leaves": 262
+  },
+  "linear_coefficients": {
+    "intercept_original": -12.52232526559903,
+    "intercept_standardized": 36.09101275409981,
+    "verification_max_abs_diff": 1.4210854715202004e-14,
+    "features": [
+      {
+        "feature": "cement",
+        "vietnamese_name": "Xi măng",
+        "unit": "kg/m³",
+        "coef_original": 0.11808520420862374,
+        "coef_standardized": 12.32844595592909,
+        "abs_coef_standardized": 12.32844595592909,
+        "train_mean": 281.4357261410788,
+        "train_std": 104.40296935209726
+      },
+      {
+        "feature": "blast_furnace_slag",
+        "vietnamese_name": "Xỉ lò cao",
+        "unit": "kg/m³",
+        "coef_original": 0.10033847370339365,
+        "coef_standardized": 8.470431600997092,
+        "abs_coef_standardized": 8.470431600997092,
+        "train_mean": 72.46802213001382,
+        "train_std": 84.41858131145366
+      },
+      {
+        "feature": "fly_ash",
+        "vietnamese_name": "Tro bay",
+        "unit": "kg/m³",
+        "coef_original": 0.07444605654949651,
+        "coef_standardized": 4.718029524186429,
+        "abs_coef_standardized": 4.718029524186429,
+        "train_mean": 53.81373443983403,
+        "train_std": 63.375143598769135
+      },
+      {
+        "feature": "water",
+        "vietnamese_name": "Nước",
+        "unit": "kg/m³",
+        "coef_original": -0.17426816709864432,
+        "coef_standardized": -3.7182247007866014,
+        "abs_coef_standardized": 3.7182247007866014,
+        "train_mean": 181.86273858921163,
+        "train_std": 21.336224295524403
+      },
+      {
+        "feature": "superplasticizer",
+        "vietnamese_name": "Phụ gia siêu dẻo",
+        "unit": "kg/m³",
+        "coef_original": 0.3444220363220839,
+        "coef_standardized": 2.0726960930230938,
+        "abs_coef_standardized": 2.0726960930230938,
+        "train_mean": 6.173680497925311,
+        "train_std": 6.017896285488615
+      },
+      {
+        "feature": "coarse_aggregate",
+        "vietnamese_name": "Cốt liệu thô (đá dăm)",
+        "unit": "kg/m³",
+        "coef_original": 0.015726999526596286,
+        "coef_standardized": 1.21303204265944,
+        "abs_coef_standardized": 1.21303204265944,
+        "train_mean": 971.088326417704,
+        "train_std": 77.13054487018036
+      },
+      {
+        "feature": "fine_aggregate",
+        "vietnamese_name": "Cốt liệu mịn (cát)",
+        "unit": "kg/m³",
+        "coef_original": 0.017247443160929625,
+        "coef_standardized": 1.3862742860491593,
+        "abs_coef_standardized": 1.3862742860491593,
+        "train_mean": 776.4471784232366,
+        "train_std": 80.3756402102235
+      },
+      {
+        "feature": "age",
+        "vietnamese_name": "Tuổi bê tông",
+        "unit": "ngày",
+        "coef_original": 0.10654977645308018,
+        "coef_standardized": 6.719757968082249,
+        "abs_coef_standardized": 6.719757968082249,
+        "train_mean": 46.97233748271093,
+        "train_std": 63.06684248222082
+      }
+    ]
+  },
+  "metrics": {
+    "linear_regression": {
+      "train": {
+        "mae": 8.03706627077647,
+        "rmse": 10.2097100127609,
+        "r2": 0.6431852140913322,
+        "residual_mean": 1.5724320570071373e-15,
+        "residual_std": 10.216778002539781,
+        "residual_min": -30.25908064613675,
+        "residual_max": 32.962830216888136,
+        "residual_abs_p95": 20.68399162287029
+      },
+      "validation": {
+        "mae": 8.788792684441574,
+        "rmse": 10.788999117142072,
+        "r2": 0.5185831713839014,
+        "residual_mean": -0.9770554770787734,
+        "residual_std": 10.779271286916725,
+        "residual_min": -27.156786275124063,
+        "residual_max": 22.43099708156889,
+        "residual_abs_p95": 21.19560109051627
+      },
+      "test": {
+        "mae": 8.694634615513742,
+        "rmse": 10.873294649260753,
+        "r2": 0.5309177262457372,
+        "residual_mean": -1.131142005899374,
+        "residual_std": 10.850286385809364,
+        "residual_min": -29.71619157239443,
+        "residual_max": 22.969476001991218,
+        "residual_abs_p95": 21.764627206999506
+      }
+    },
+    "decision_tree": {
+      "train": {
+        "mae": 1.780043641012976,
+        "rmse": 2.9772404069306266,
+        "r2": 0.9696580255805048,
+        "residual_mean": -1.3758780498812452e-16,
+        "residual_std": 2.9793014943404708,
+        "residual_min": -24.748741019999994,
+        "residual_max": 12.905535159555548,
+        "residual_abs_p95": 6.713656816528567
+      },
+      "validation": {
+        "mae": 4.63668847254327,
+        "rmse": 5.949907272993167,
+        "r2": 0.8535870984412178,
+        "residual_mean": 0.6801719432946083,
+        "residual_std": 5.92993879031914,
+        "residual_min": -14.82304452399999,
+        "residual_max": 17.573938851333338,
+        "residual_abs_p95": 11.756673886428572
+      },
+      "test": {
+        "mae": 4.974450034288504,
+        "rmse": 7.323519525250999,
+        "r2": 0.7872025617759857,
+        "residual_mean": -0.16574035463215622,
+        "residual_std": 7.346008768534758,
+        "residual_min": -28.510981726666657,
+        "residual_max": 23.538710639999998,
+        "residual_abs_p95": 15.988402604833333
+      }
+    }
+  },
+  "worked_example": {
+    "test_row_index": 103,
+    "inputs": {
+      "cement": 350.0,
+      "blast_furnace_slag": 0.0,
+      "fly_ash": 0.0,
+      "water": 186.0,
+      "superplasticizer": 0.0,
+      "coarse_aggregate": 1050.0,
+      "fine_aggregate": 770.0,
+      "age": 28.0
+    },
+    "intercept_original": -12.52232526559903,
+    "terms": [
+      {
+        "feature": "cement",
+        "vietnamese_name": "Xi măng",
+        "unit": "kg/m³",
+        "x_value": 350.0,
+        "coef_original": 0.11808520420862374,
+        "contribution": 41.32982147301831
+      },
+      {
+        "feature": "blast_furnace_slag",
+        "vietnamese_name": "Xỉ lò cao",
+        "unit": "kg/m³",
+        "x_value": 0.0,
+        "coef_original": 0.10033847370339365,
+        "contribution": 0.0
+      },
+      {
+        "feature": "fly_ash",
+        "vietnamese_name": "Tro bay",
+        "unit": "kg/m³",
+        "x_value": 0.0,
+        "coef_original": 0.07444605654949651,
+        "contribution": 0.0
+      },
+      {
+        "feature": "water",
+        "vietnamese_name": "Nước",
+        "unit": "kg/m³",
+        "x_value": 186.0,
+        "coef_original": -0.17426816709864432,
+        "contribution": -32.41387908034784
+      },
+      {
+        "feature": "superplasticizer",
+        "vietnamese_name": "Phụ gia siêu dẻo",
+        "unit": "kg/m³",
+        "x_value": 0.0,
+        "coef_original": 0.3444220363220839,
+        "contribution": 0.0
+      },
+      {
+        "feature": "coarse_aggregate",
+        "vietnamese_name": "Cốt liệu thô (đá dăm)",
+        "unit": "kg/m³",
+        "x_value": 1050.0,
+        "coef_original": 0.015726999526596286,
+        "contribution": 16.5133495029261
+      },
+      {
+        "feature": "fine_aggregate",
+        "vietnamese_name": "Cốt liệu mịn (cát)",
+        "unit": "kg/m³",
+        "x_value": 770.0,
+        "coef_original": 0.017247443160929625,
+        "contribution": 13.280531233915811
+      },
+      {
+        "feature": "age",
+        "vietnamese_name": "Tuổi bê tông",
+        "unit": "ngày",
+        "x_value": 28.0,
+        "coef_original": 0.10654977645308018,
+        "contribution": 2.983393740686245
+      }
+    ],
+    "y_actual": 34.29453624,
+    "y_pred_linear": 29.170891604599603,
+    "residual_linear": 5.123644635400396,
+    "abs_error_linear": 5.123644635400396,
+    "y_pred_tree": 33.1637956,
+    "residual_tree": 1.130740639999999,
+    "abs_error_tree": 1.130740639999999
+  },
+  "test_improvement_tree_vs_linear": {
+    "mae_reduction_mpa": 3.7201845812252383,
+    "rmse_reduction_mpa": 3.549775124009754,
+    "r2_gain": 0.2562848355302485
+  }
+}

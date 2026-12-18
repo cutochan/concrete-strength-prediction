@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Cấp phối mác thấp - trung bình (tuổi 7 ngày)",
+    "inputs": {
+      "cement": 200.0,
+      "blast_furnace_slag": 0.0,
+      "fly_ash": 100.0,
+      "water": 190.0,
+      "superplasticizer": 4.0,
+      "coarse_aggregate": 1020.0,
+      "fine_aggregate": 820.0,
+      "age": 7.0
+    },
+    "domain_valid": true,
+    "pred_linear_mpa": 17.74,
+    "pred_tree_mpa": 13.33
+  },
+  {
+    "name": "Cấp phối phổ thông tiêu chuẩn (tuổi 28 ngày)",
+    "inputs": {
+      "cement": 320.0,
+      "blast_furnace_slag": 50.0,
+      "fly_ash": 0.0,
+      "water": 180.0,
+      "superplasticizer": 6.0,
+      "coarse_aggregate": 980.0,
+      "fine_aggregate": 780.0,
+      "age": 28.0
+    },
+    "domain_valid": true,
+    "pred_linear_mpa": 32.83,
+    "pred_tree_mpa": 45.8
+  },
+  {
+    "name": "Cấp phối cường độ cao (xi măng cao, nước thấp, siêu dẻo, 56 ngày)",
+    "inputs": {
+      "cement": 450.0,
+      "blast_furnace_slag": 100.0,
+      "fly_ash": 0.0,
+      "water": 155.0,
+      "superplasticizer": 12.0,
+      "coarse_aggregate": 950.0,
+      "fine_aggregate": 740.0,
+      "age": 56.0
+    },
+    "domain_valid": true,
+    "pred_linear_mpa": 61.44,
+    "pred_tree_mpa": 79.39
+  }
+]

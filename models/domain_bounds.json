@@ -1,0 +1,50 @@
+{
+  "cement": {
+    "min": 102.0,
+    "max": 540.0,
+    "median": 272.8,
+    "mean": 281.4357261410788
+  },
+  "blast_furnace_slag": {
+    "min": 0.0,
+    "max": 359.4,
+    "median": 22.0,
+    "mean": 72.46802213001382
+  },
+  "fly_ash": {
+    "min": 0.0,
+    "max": 200.0,
+    "median": 0.0,
+    "mean": 53.81373443983403
+  },
+  "water": {
+    "min": 121.75,
+    "max": 247.0,
+    "median": 185.7,
+    "mean": 181.86273858921163
+  },
+  "superplasticizer": {
+    "min": 0.0,
+    "max": 32.2,
+    "median": 6.13,
+    "mean": 6.173680497925311
+  },
+  "coarse_aggregate": {
+    "min": 801.0,
+    "max": 1134.3,
+    "median": 967.0,
+    "mean": 971.088326417704
+  },
+  "fine_aggregate": {
+    "min": 594.0,
+    "max": 992.6,
+    "median": 780.58,
+    "mean": 776.4471784232366
+  },
+  "age": {
+    "min": 1.0,
+    "max": 365.0,
+    "median": 28.0,
+    "mean": 46.97233748271093
+  }
+}
